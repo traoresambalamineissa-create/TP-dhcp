@@ -57,3 +57,12 @@ Consulter le [compte rendu complet](Compte-rendu.md).
 ---
 
 *Projet réalisé dans le cadre de travaux pratiques en télécommunications et réseaux.*
+## 📸 Captures d'écran
+
+Les captures d'écran du projet sont disponibles dans le dossier :
+
+[Consulter les captures d'écran](captures/)
+
+## 📄 Compte rendu détaillé
+
+[Lire le compte rendu du TP](Compte-rendu.md)
